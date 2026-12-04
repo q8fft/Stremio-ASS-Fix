@@ -22,6 +22,7 @@ A tiny, unofficial patch that unlocks local ASS subtitle support in Stremio with
 - One-file installation.
 - Built-in backup and restore.
 - Approximately 10.5 KB.
+<img width="733" height="373" alt="image" src="https://github.com/user-attachments/assets/7a7578d2-5bee-4e27-8be0-80a0bfe52cc0" />
 
 ## Installation
 
